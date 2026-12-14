@@ -6,10 +6,12 @@ import os
 ENTRY = (
     "FORMULA: '[PRODUCT, material + color] on [SURFACE], [BACKGROUND], lit by "
     "[LIGHT: direction + softness], shot at [ANGLE] with a [LENS] lens, [STYLE/MOOD], "
-    "sharp focus on [HERO DETAIL], one soft shadow, no props, text or people, square crop.' "
+    "sharp focus on [HERO DETAIL], true-to-life color, one soft shadow, no props, text or "
+    "people, square crop.' "
     "EXAMPLE: 'Matte black ceramic mug on pale oak, seamless warm-white background, lit by "
     "soft window light from the left with a white bounce card, shot at 45 degrees with an "
-    "85mm lens, calm minimal studio style, sharp focus on the glazed rim, one soft shadow, "
+    "85mm lens, calm minimal studio style, sharp focus on the glazed rim and handle curve, "
+    "true-to-life color, one soft shadow, "
     "no props, text or people, square crop.'"
 )
 def main():
